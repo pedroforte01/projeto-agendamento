@@ -6,7 +6,6 @@ from dotenv import load_dotenv
 load_dotenv()
 URL_CONEXAO = os.getenv("DATABASE_URL", "postgresql://postgres:postgres@localhost:5432/agendamento")
 
-
 def verificar_acesso(usuario_digitado, senha_digitada):
     try:
         conn = psycopg2.connect(URL_CONEXAO)
